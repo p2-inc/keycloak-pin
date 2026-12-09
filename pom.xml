@@ -203,14 +203,14 @@
     <dependency>
       <groupId>org.jsoup</groupId>
       <artifactId>jsoup</artifactId>
-      <version>1.22.2</version>
+      <version>1.23.2</version>
       <scope>test</scope>
     </dependency>
     <!-- bcrypt verification of imported PIN hashes (OpenBSDBCrypt); Keycloak's non-FIPS distribution ships bcprov. Tests also use it for Argon2 and bcrypt fixtures, independent of Keycloak's provider -->
     <dependency>
       <groupId>org.bouncycastle</groupId>
       <artifactId>bcprov-jdk18on</artifactId>
-      <version>1.81</version>
+      <version>1.85</version>
       <scope>provided</scope>
     </dependency>
   </dependencies>
